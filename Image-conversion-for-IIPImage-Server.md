@@ -1,0 +1,1 @@
+`convert Tile_r1-c1_w043_sec050.tif -define tiff:tile-geometry=256x256 ptif:new.tif`
