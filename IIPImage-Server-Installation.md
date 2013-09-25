@@ -10,5 +10,5 @@
 
 `sudo a2enmod fastcgi`
 
-`sudo apache2ctl graceful`
+`sudo service apache2 restart`
 
