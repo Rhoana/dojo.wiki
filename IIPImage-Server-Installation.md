@@ -32,6 +32,6 @@
 
  `FcgidInitialEnv MAX_CVT "5000"`
 
-`FcgidInitialEnv FILESYSTEM_PREFIX "/media/d/SPEED/DATA/"`
+ `FcgidInitialEnv FILESYSTEM_PREFIX "/media/d/SPEED/DATA/"`
 
-`FcgidInitialEnv MEMCACHED_SERVERS "localhost"`
+ `FcgidInitialEnv MEMCACHED_SERVERS "localhost"`
