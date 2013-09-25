@@ -12,3 +12,6 @@
 
 `sudo service apache2 restart`
 
+3. Access the server
+
+`http://localhost/iipsrv/iipsrv.fcgi`
