@@ -7,6 +7,8 @@
 2. Activate Fast CGI module
 
 `sudo apt-get install libapache2-mod-fastcgi`
+
 `sudo a2enmod fastcgi`
+
 `sudo apache2ctl graceful`
 
