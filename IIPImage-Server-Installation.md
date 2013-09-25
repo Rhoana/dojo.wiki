@@ -35,3 +35,5 @@
  `FcgidInitialEnv FILESYSTEM_PREFIX "/media/d/SPEED/DATA/"`
 
  `FcgidInitialEnv MEMCACHED_SERVERS "localhost"`
+
+5. Make sure /media/d/SPEED/DATA is group-readble
