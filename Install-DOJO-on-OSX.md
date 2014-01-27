@@ -1,4 +1,3 @@
-
 - sudo brew install libevent
 
 - sudo easy_install pip
@@ -10,5 +9,7 @@
 - brew install hdf5
 
 - sudo pip install h5py --allow-external h5py --allow-unverified h5py
+
+- brew install libjpeg libpng
 
 - sudo pip install pil --allow-external pil --allow-unverified pil
