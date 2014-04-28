@@ -1,0 +1,28 @@
+Here, we list the requirements for running the Dojo server.
+
+### Mac OS X
+We suggest using **Homebrew** to install the following:
+* brew install hdf5 libjpeg libpng libtiff webp
+
+### Ubuntu
+Here, we only need the hdf5 libraries.
+* sudo apt-get install libhdf5-dev
+
+### Python packages
+Once we have installed the dependencies from above, we can install the using PIP
+
+This installs the pip utility for easy installation of python packages:
+* sudo easy_install pip
+
+Then, we use **pip** to install the following
+* sudo pip install **tornado**
+
+Here, we specify _ARCHFLAGS_ to support the newest version of Mac OS X but this should cause no problems on Ubuntu.
+
+* sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **h5py**
+* sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **PIL** --allow-unverified PIL --allow-external PIL
+* sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **mahotas**
+* sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **cython**
+* sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **imread**
+* sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **scikit-image**
+
