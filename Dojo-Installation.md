@@ -25,4 +25,5 @@ Here, we specify _ARCHFLAGS_ to support the newest version of Mac OS X but this 
 * sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **cython**
 * sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **imread**
 * sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **scikit-image**
+* sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **lxml**
 
