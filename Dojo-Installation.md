@@ -1,5 +1,8 @@
 Here, we list the requirements for running the Dojo server.
 
+** First step: Checkout the Dojo repository! **
+
+
 ### Mac OS X
 We suggest using **Homebrew** to install the following:
 * brew install hdf5 libjpeg libpng libtiff webp
@@ -27,3 +30,5 @@ Here, we specify _ARCHFLAGS_ to support the newest version of Mac OS X but this 
 * sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **scikit-image**
 * sudo ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install **lxml**
 
+** Then, run dojo.py!
+** Setup instructions are available here: https://www.youtube.com/watch?v=EHU7eGI5ixs
