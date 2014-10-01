@@ -9,7 +9,9 @@ We suggest using **Homebrew** to install the following:
 
 ### Ubuntu
 Here, we need to install the following:
-* sudo apt-get install libhdf5-dev python-setuptools python-dev python-numpy g++ libpng-dev libtiff-dev libwebp-dev libxml2-dev libxslt-dev lib32z1-dev python-scipy
+* sudo apt-get install libhdf5-dev python-setuptools python-dev python-numpy g++ libpng-dev libtiff-dev libwebp-dev libxml2-dev libxslt-dev lib32z1-dev python-scipy libjpeg-dev zlib1g-dev
+* ln -s /usr/lib/x86_64-linux-gnu/libjpeg.so /usr/lib
+* ln -s /usr/lib/x86_64-linux-gnu/libz.so /usr/lib
 
 ### Python packages
 Once we have installed the dependencies from above, we can install the using PIP
