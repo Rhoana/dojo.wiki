@@ -8,8 +8,8 @@ We suggest using **Homebrew** to install the following:
 * brew install hdf5 libjpeg libpng libtiff webp
 
 ### Ubuntu
-Here, we only need the hdf5 libraries and the easy_install tool.
-* sudo apt-get install libhdf5-dev python-setuptools python-dev
+Here, we need to install the following:
+* sudo apt-get install libhdf5-dev python-setuptools python-dev python-numpy
 
 ### Python packages
 Once we have installed the dependencies from above, we can install the using PIP
