@@ -9,7 +9,7 @@ We suggest using **Homebrew** to install the following:
 
 ### Ubuntu
 Here, we only need the hdf5 libraries and the easy_install tool.
-* sudo apt-get install libhdf5-dev python-setuptools
+* sudo apt-get install libhdf5-dev python-setuptools python-dev
 
 ### Python packages
 Once we have installed the dependencies from above, we can install the using PIP
