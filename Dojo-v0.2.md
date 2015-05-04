@@ -4,6 +4,8 @@ Overall: Dojo should be a slim and easy to use tool
 
 We need:
 
+* add "ToDo" list for users based on automatic detection of orphans or possible orphans on Jeff's request
+* emphasize 3D view
 * Undo/Redo system
 * disable multi-user access
 * Keep the 1k x 1k limitation and split data into cubes. Spawn a dojo instance for each keep
@@ -11,3 +13,8 @@ We need:
 * improve 2D splits to move along slices
 * add "relabel" functionality to keep it simple and still be able to resolve connected-component 3D merge situations
 * add cell type annotation
+* get feedback from Alyssa on adjust functionality (maybe remove it)
+
+Timeline:
+
+* the first interns will arrive in 4 weeks so we need a stable version then
