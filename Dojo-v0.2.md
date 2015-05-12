@@ -13,7 +13,7 @@ We need:
 * improve 2D splits to move along slices
 * add "relabel" functionality to keep it simple and still be able to resolve connected-component 3D merge situations
 * add cell type annotation
-* get feedback from Alyssa on adjust functionality (maybe remove it)
+* remove adjust functionality
 
 Timeline:
 
