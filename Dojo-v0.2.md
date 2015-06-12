@@ -7,7 +7,7 @@ We need:
 * add "ToDo" list for users based on automatic detection of orphans or possible orphans on Jeff's request
 * ~~emphasize and fix 3D view~~
 * Undo/Redo system
-* disable multi-user access which reduces complexity
+* ~~disable multi-user access which reduces complexity~~
 * keep the 1k x 1k limitation and split data into cubes. Spawn a dojo instance for each cube
 * add 2D merging (3D already exists)
 * improve 2D splits to move along slices
