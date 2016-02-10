@@ -5,7 +5,7 @@ Here, we list the requirements for running the Dojo server.
 
 ### Mac OS X
 We suggest using **Homebrew** to install the following:
-* brew install hdf5 libjpeg libpng libtiff webp
+* brew install hdf5 libjpeg libpng libtiff webp opencv
 
 ### Ubuntu
 Here, we need to install the following:
